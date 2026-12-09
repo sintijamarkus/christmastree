@@ -9,3 +9,4 @@
 | 5 | Removed the unused `@supabase/ssr` package and the template's dark-mode CSS | No | Kept |
 | 6 | Silenced 2 React lint rules (`set-state-in-effect`) for data-loading effects | No | _Reviewer to decide_ |
 | 7 | First Vercel deploy crashed: the env vars weren't in the build. Vercel flagged `NEXT_PUBLIC_` vars marked "Secret"; fixed by switching to "Config" and redeploying | No | Fixed |
+| 8 | AI bug: `next_tree` failed for signed-out visitors ("permission denied for table trees") because the AI hid `owner_id` from them, but the function reads it. Fixed with migration `20261209130000` (security definer, still returns only id/title/photo) | No | Fixed |
