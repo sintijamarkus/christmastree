@@ -5,7 +5,7 @@
 ## Status
 | Track | Status |
 |---|---|
-| Build | Phase 1 SQL written, not yet applied |
+| Build | All 4 phases coded; lint + typecheck + build pass. ⏳ Not yet tested against the real database (needs the SQL applied + env vars) |
 | Deployment | ⏳ pending: Driver imports the repo into Vercel |
 | External testing (other team) | ⏳ not started |
 
@@ -82,11 +82,11 @@ Storage bucket "trees": public read, files at "<owner_id>/<uuid>.<ext>"
 - [ ] Sign in, refresh keeps the session, Sign out
 
 ### Phase 3: upload and delete
-- [ ] Add a tree (preview, validation, error states, rollback of the photo if the DB insert fails)
-- [ ] My Trees with confirm-delete (row → ratings cascade → photo removed; retry if photo removal fails)
+- [x] (coded, untested) Add a tree (preview, validation, error states, rollback of the photo if the DB insert fails)
+- [x] (coded, untested) My Trees with confirm-delete (row → ratings cascade → photo removed; retry if photo removal fails)
 
 ### Phase 4: rate and advance
-- [ ] Random tree home, stars, results, Next tree, empty state
+- [x] (coded, untested) Random tree home, stars, results, Next tree, empty state
 - [ ] Signed-out star → Google → back to the same tree
 - [ ] Double-click / Back can't double-vote (idempotent `rate_tree` + UNIQUE)
 
