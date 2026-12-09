@@ -74,10 +74,12 @@ Storage bucket "trees": public read, files at "<owner_id>/<uuid>.<ext>"
 
 ### Phase 1: database and permissions
 - [x] Migration `supabase/migrations/20261209120000_trees_ratings.sql`
-- [ ] Applied to the confirmed Supabase project (Driver, SQL Editor)
+- [x] Both migrations applied to `hikdmmbdfirzydtlzxwv` (Driver, SQL Editor)
+- [x] Verified via the REST API as a signed-out visitor: next_tree works; rate_tree, inserting a tree, reading ratings and reading trees.owner_id are all denied (42501)
 - [ ] Backend checks: self-vote rejected, duplicate vote ignored, stars=6 rejected, other user can't delete
 
 ### Phase 2: Google accounts
+- [x] Google OAuth consent screen: External, **In production** (Branding completed, authorized domains christmastree1234.vercel.app + hikdmmbdfirzydtlzxwv.supabase.co)
 - [ ] Google OAuth client + Supabase Google provider (Driver)
 - [ ] Supabase URL config: Site URL = Vercel URL; Redirect URLs = `http://localhost:3000/**`, `https://<vercel-domain>/**`
 - [ ] Sign in, refresh keeps the session, Sign out
