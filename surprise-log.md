@@ -8,3 +8,4 @@
 | 4 | Wrote phases 2–4 (auth, upload/delete, voting) in one go, before the database was applied, to fit the hour | No (the brief says phase by phase) | _Reviewer to decide_ |
 | 5 | Removed the unused `@supabase/ssr` package and the template's dark-mode CSS | No | Kept |
 | 6 | Silenced 2 React lint rules (`set-state-in-effect`) for data-loading effects | No | _Reviewer to decide_ |
+| 7 | First Vercel deploy crashed: the env vars weren't in the build. Vercel flagged `NEXT_PUBLIC_` vars marked "Secret"; fixed by switching to "Config" and redeploying | No | Fixed |

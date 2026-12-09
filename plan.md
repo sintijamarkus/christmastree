@@ -6,11 +6,12 @@
 | Track | Status |
 |---|---|
 | Build | All 4 phases coded; lint + typecheck + build pass. ⏳ Not yet tested against the real database (needs the SQL applied + env vars) |
-| Deployment | ⏳ pending: Driver imports the repo into Vercel |
+| Deployment | ✅ Live at https://christmastree1234.vercel.app, loads in a private window without a Vercel login |
 | External testing (other team) | ⏳ not started |
 
-**Public URL to share:** _TBD (the production `*.vercel.app` domain, not a per-deployment preview URL)_
+**Public URL to share:** https://christmastree1234.vercel.app (production domain; do NOT share the long per-deployment URL)
 **Repo:** https://github.com/sintijamarkus/christmastree
+**Supabase project ref:** `hikdmmbdfirzydtlzxwv` (https://hikdmmbdfirzydtlzxwv.supabase.co), confirmed by the Driver
 
 ## Scope (Product Owner: draft accepted by default because of the 1-hour limit; veto any line)
 **Can do**
@@ -67,8 +68,8 @@ Storage bucket "trees": public read, files at "<owner_id>/<uuid>.<ext>"
 ## Phases
 ### Milestone 2: empty app deployed
 - [x] Next.js shell, `.env.example`, git init
-- [ ] Push to GitHub (Driver)
-- [ ] Import into Vercel, add env vars, deploy (Driver)
+- [x] Push to GitHub
+- [x] Import into Vercel, add env vars (type Config), redeploy
 - [ ] Opened on a phone + in a private window without a Vercel login (Tester)
 
 ### Phase 1: database and permissions
